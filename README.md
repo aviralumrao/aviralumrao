@@ -1,4 +1,8 @@
 <div align="center">
+  <h1>Hey, I'm Aviral Umrao 👋</h1>
+  <p><strong>Backend developer building systems people can rely on.</strong></p>
+  <p>Java · Spring Boot · PostgreSQL · Redis · Docker</p>
+  <p>I work on APIs, real-time features, and AI-powered products, from the first endpoint to deployment.</p>
   <img src="./assets/hero.svg" alt="Terminal: Aviral Umrao, Backend Developer" width="100%"/>
 </div>
 
@@ -25,20 +29,7 @@
 ## `$ ./stats --github`
 
 <div align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=aviralumrao&show_icons=true&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=3fb950&text_color=e6edf3&icon_color=79c0ff&ring_color=3fb950&include_all_commits=true&count_private=true"/>
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aviralumrao&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=3fb950&text_color=e6edf3"/>
-  <br/>
   <img alt="Streak" src="https://streak-stats.demolab.com/?user=aviralumrao&theme=dark&background=0d1117&border=30363d&ring=3fb950&fire=ffa657&currStreakLabel=79c0ff&sideLabels=d2a8ff&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e"/>
-</div>
-
-<br/>
-
-## `$ git log --graph --live`
-
-<div align="center">
-  <img src="./git-feed.svg" alt="My latest commits as a git log graph" width="100%"/>
-  <br/>
-  <sub>Real commits from my public repos. Refreshed automatically every 6 hours by GitHub Actions.</sub>
 </div>
 
 <br/>
