@@ -39,8 +39,8 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-aviralumrao-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff&labelColor=0d1117&color=30363d)](https://linkedin.com/in/aviralumrao)
-[![Portfolio](https://img.shields.io/badge/portfolio-visit-0d1117?style=for-the-badge&logo=vercel&logoColor=3fb950&labelColor=0d1117&color=30363d)](https://YOUR-PORTFOLIO-URL)
-[![Resume](https://img.shields.io/badge/resume-download-0d1117?style=for-the-badge&logo=readme&logoColor=ffa657&labelColor=0d1117&color=30363d)](./Aviral_Umrao_Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/portfolio-visit-0d1117?style=for-the-badge&logo=vercel&logoColor=3fb950&labelColor=0d1117&color=30363d)](https://aviralumrao.devs.surf/)
+[![Resume](https://img.shields.io/badge/resume-download-0d1117?style=for-the-badge&logo=readme&logoColor=ffa657&labelColor=0d1117&color=30363d)](https://aviralumrao.devs.surf/resume.pdf)
 
 </div>
 
